@@ -1,17 +1,41 @@
-Profile Card Project
+# Profile Card Project
 
-A responsive profile card built with HTML, CSS and JavaScript for Frontend Wizards Stage 1B.
+A simple responsive Profile Card built with **HTML, CSS, and JavaScript** for the Frontend Wizards task.
 
-Tools Used: HTML5, CSS3, JavaScript
+---
 
-How to run:
-Clone the repository
-Open project folder in VS Code
-Open index.html in browser or use Live Server
+## 🚀 Live Demo
 
-Features :
-Responsive design
-Live time updates
-Accessible layout
-Semantic HTML
-Keyboard-friendly links
+**Live URL:** https://hng-task-1b.vercel.app/
+
+---
+
+## 📂 GitHub Repository
+
+## **GitHub Repo:** https://github.com/BTScoder/HNG-Task-1b-
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+---
+
+## ✨ Features
+
+- Clean profile card layout
+- User name and biography
+- Current time in milliseconds
+- Avatar image
+- Social media links
+- Hobbies list
+- Dislikes list
+- Responsive design
+- Accessible structure
+
+---
+
+## 👤 Author
+
+like_jennie
