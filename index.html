@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <article
+        class="profile-card"
+        data-testid="test-profile-card"
+        aria-label="User profile card"
+      >
+        <figure class="profile-avatar-wrap">
+          <img
+            class="profile-avatar"
+            src="images\Coolness-amico.svg"
+            alt="profile-pic"
+            data-testid="test-user-avatar"
+            width="240"
+            height="240"
+          />
+        </figure>
+
+        <div class="profile-content">
+          <header class="profile-header">
+            <h1 data-testid="test-user-name" class="test-name">John Doe</h1>
+            <p data-testid="test-user-bio" class="bio">
+              Frontend engineer who enjoys creating usable interfaces, writing
+              clean JavaScript, and mentoring junior developers.
+            </p>
+            <p class="time-row">
+              <span class="time-label">Current time (ms):</span>
+              <span
+                data-testid="test-user-time"
+                id="user-time"
+                aria-live="polite"
+                >0</span
+              >
+            </p>
+          </header>
+
+          <nav
+            aria-label="Social media links"
+            data-testid="test-user-social-links"
+          >
+            <ul class="social-list">
+              <li>
+                <a
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-github"
+                  >GitHub profile</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://twitter.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-twitter"
+                  >Twitter profile</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-linkedin"
+                  >LinkedIn profile</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <section class="hobbies-dislikes">
+            <section class="list-section" aria-labelledby="hobbies-title">
+              <h2 id="hobbies-title">Hobbies</h2>
+              <ul data-testid="test-user-hobbies">
+                <li>Coding side projects</li>
+                <li>Reading biographies</li>
+                <li>Playing football</li>
+              </ul>
+            </section>
+
+            <section class="list-section" aria-labelledby="dislikes-title">
+              <h2 id="dislikes-title">Dislikes</h2>
+              <ul data-testid="test-user-dislikes">
+                <li>Spam messages</li>
+                <li>Unclear requirements</li>
+                <li>Needless delays</li>
+              </ul>
+            </section>
+          </section>
+        </div>
+      </article>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
